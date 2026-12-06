@@ -11,9 +11,9 @@
     <PackageVersion Include="Akka.Persistence.TCK" Version="1.5.75" />
     <PackageVersion Include="Akka.Hosting" Version="1.5.75" />
     <!-- Surgewave (consumed from nuget.org / GitHub Packages) -->
-    <PackageVersion Include="Kuestenlogik.Surgewave.Client" Version="0.6.0" />
+    <PackageVersion Include="Kuestenlogik.Surgewave.Client" Version="0.7.3" />
     <PackageVersion Include="Kuestenlogik.Surgewave.Runtime" Version="0.6.0" />
-    <PackageVersion Include="Kuestenlogik.Surgewave.Schema.Registry.Client" Version="0.6.0" />
+    <PackageVersion Include="Kuestenlogik.Surgewave.Schema.Registry.Client" Version="0.7.3" />
     <!-- Logging -->
     <PackageVersion Include="Microsoft.Extensions.Logging.Abstractions" Version="10.0.14" />
     <PackageVersion Include="Microsoft.Extensions.Hosting.Abstractions" Version="10.0.13" />
